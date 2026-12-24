@@ -1,0 +1,6 @@
+{
+ "parent": "dolluniverse:block/tide_5",
+ "textures": {
+  "rim": "minecraft:block/white_wool"
+ }
+}

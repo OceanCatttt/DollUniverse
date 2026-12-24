@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "apple": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:golden_apple"
+          }
+        ]
+      }
+    },
+    "known": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "dolluniverse:growth_inhibitor"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "apple",
+      "known"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "dolluniverse:growth_inhibitor"
+    ]
+  }
+}

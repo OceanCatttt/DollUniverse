@@ -1,0 +1,241 @@
+{
+  "anon_1": {
+    "sounds": [
+      "dolluniverse:ambient/anon_1"
+    ]
+  },
+  "anon_2": {
+    "sounds": [
+      "dolluniverse:ambient/anon_2"
+    ]
+  },
+  "anon_4": {
+    "sounds": [
+      "dolluniverse:ambient/anon_4"
+    ]
+  },
+  "anon_cry": {
+    "sounds": [
+      "dolluniverse:cry/anon_cry"
+    ]
+  },
+  "milk_giggle": {
+    "sounds": [
+      "dolluniverse:drink/milk_giggle"
+    ]
+  },
+  "ask_milk": {
+    "sounds": [
+      "dolluniverse:eager/ask_milk"
+    ]
+  },
+  "toy_laugh": {
+    "sounds": [
+      "dolluniverse:play/toy_laugh"
+    ]
+  },
+  "anon_sad": {
+    "sounds": [
+      "dolluniverse:sad/anon_sad"
+    ]
+  },
+  "mama_bark": {
+    "sounds": [
+      "dolluniverse:mama/bark"
+    ]
+  },
+  "mama_kids1": {
+    "sounds": [
+      "dolluniverse:mama/kids1"
+    ]
+  },
+  "mama_kids2": {
+    "sounds": [
+      "dolluniverse:mama/kids2"
+    ]
+  },
+  "mama_idle1": {
+    "sounds": [
+      "dolluniverse:mama/idle1"
+    ]
+  },
+  "mama_idle2": {
+    "sounds": [
+      "dolluniverse:mama/idle2"
+    ]
+  },
+  "mama_ask": {
+    "sounds": [
+      "dolluniverse:mama/ask"
+    ]
+  },
+  "mama_wild": {
+    "sounds": [
+      "dolluniverse:mama/wild"
+    ]
+  },
+  "mama_tame": {
+    "sounds": [
+      "dolluniverse:mama/tame"
+    ]
+  },
+  "mama_sandwich": {
+    "sounds": [
+      "dolluniverse:mama/sandwich"
+    ]
+  },
+  "mama_food": {
+    "sounds": [
+      "dolluniverse:mama/food"
+    ]
+  },
+  "mama_cry": {
+    "sounds": [
+      "dolluniverse:mama/cry"
+    ]
+  },
+  "mama_fear": {
+    "sounds": [
+      "dolluniverse:mama/fear"
+    ]
+  },
+  "mama_laugh": {
+    "sounds": [
+      "dolluniverse:mama/laugh"
+    ]
+  },
+  "mama_sad": {
+    "sounds": [
+      "dolluniverse:mama/sad"
+    ]
+  },
+  "mama_comfort": {
+    "sounds": [
+      "dolluniverse:mama/comfort"
+    ]
+  },
+  "mama_feed": {
+    "sounds": [
+      "dolluniverse:mama/feed"
+    ]
+  },
+  "mama_question": {
+    "sounds": [
+      "dolluniverse:mama/question"
+    ]
+  },
+  "mama_gift": {
+    "sounds": [
+      "dolluniverse:mama/gift"
+    ]
+  },
+  "mama_play": {
+    "sounds": [
+      "dolluniverse:mama/play"
+    ]
+  },
+  "mama_proud": {
+    "sounds": [
+      "dolluniverse:mama/proud"
+    ]
+  },
+  "mama_warning": {
+    "sounds": [
+      "dolluniverse:mama/warning"
+    ]
+  },
+  "mama_sorry": {
+    "sounds": [
+      "dolluniverse:mama/sorry"
+    ]
+  },
+  "mama_giggle": {
+    "sounds": [
+      "dolluniverse:mama/giggle"
+    ]
+  },
+  "tensura_idle": {
+    "sounds": [
+      "dolluniverse:tensura/idle"
+    ]
+  },
+  "tensura_trip": {
+    "sounds": [
+      "dolluniverse:tensura/trip"
+    ]
+  },
+  "tensura_sit": {
+    "sounds": [
+      "dolluniverse:tensura/sit"
+    ]
+  },
+  "tensura_beg": {
+    "sounds": [
+      "dolluniverse:tensura/beg"
+    ]
+  },
+  "tensura_hurt": {
+    "sounds": [
+      "dolluniverse:tensura/hurt"
+    ]
+  },
+  "tensura_flee": {
+    "sounds": [
+      "dolluniverse:tensura/flee"
+    ]
+  },
+  "tensura_sad": {
+    "sounds": [
+      "dolluniverse:tensura/sad"
+    ]
+  },
+  "tensura_roll": {
+    "sounds": [
+      "dolluniverse:tensura/roll"
+    ]
+  },
+  "tensura_death": {
+    "sounds": [
+      "dolluniverse:tensura/death"
+    ]
+  },
+  "tensura_play": {
+    "sounds": [
+      "dolluniverse:tensura/play"
+    ]
+  },
+  "tensura_encounter": {"sounds":["dolluniverse:tensura/encounter"]},
+  "tensura_wild_hit": {"sounds":["dolluniverse:tensura/wild_hit"]},
+  "tensura_wild_cry": {"sounds":["dolluniverse:tensura/tantrum"]},
+  "tensura_tantrum": {
+    "sounds": [
+      "dolluniverse:tensura/tantrum"
+    ]
+  },
+  "tensura_belly": {
+    "sounds": [
+      "dolluniverse:tensura/belly"
+    ]
+  },
+  "tensura_eat": {
+    "sounds": [
+      "dolluniverse:tensura/eat"
+    ]
+  },
+  "baby_tensura_idle": {
+    "sounds": [
+      "dolluniverse:baby_tensura/idle1",
+      "dolluniverse:baby_tensura/idle2"
+    ]
+  },
+  "baby_tensura_eat": {
+    "sounds": [
+      "dolluniverse:baby_tensura/eat"
+    ]
+  },
+  "baby_tensura_cry": {
+    "sounds": [
+      "dolluniverse:baby_tensura/cry"
+    ]
+  }
+}

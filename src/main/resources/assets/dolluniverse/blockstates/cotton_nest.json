@@ -1,0 +1,4348 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "color": "white",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_white",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_white",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_white",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_white",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_orange",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_orange",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_orange",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_orange",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_magenta",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_magenta",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_magenta",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_magenta",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_light_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_light_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_light_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_light_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_yellow",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_yellow",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_yellow",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_yellow",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_lime",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_lime",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_lime",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_lime",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_pink",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_pink",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_pink",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_pink",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_light_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_light_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_light_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_light_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_cyan",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_cyan",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_cyan",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_cyan",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_purple",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_purple",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_purple",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_purple",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_brown",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_brown",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_brown",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_brown",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_green",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_green",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_green",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_green",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_red",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_red",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_red",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_red",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_black",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_black",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_black",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_0_black",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_white",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_white",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_white",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_white",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_orange",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_orange",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_orange",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_orange",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_magenta",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_magenta",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_magenta",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_magenta",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_light_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_light_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_light_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_light_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_yellow",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_yellow",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_yellow",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_yellow",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_lime",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_lime",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_lime",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_lime",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_pink",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_pink",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_pink",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_pink",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_light_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_light_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_light_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_light_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_cyan",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_cyan",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_cyan",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_cyan",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_purple",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_purple",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_purple",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_purple",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_brown",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_brown",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_brown",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_brown",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_green",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_green",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_green",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_green",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_red",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_red",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_red",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_red",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_black",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_black",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_black",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_1_black",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_white",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_white",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_white",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_white",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_orange",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_orange",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_orange",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_orange",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_magenta",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_magenta",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_magenta",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_magenta",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_light_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_light_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_light_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_light_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_yellow",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_yellow",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_yellow",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_yellow",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_lime",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_lime",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_lime",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_lime",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_pink",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_pink",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_pink",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_pink",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_light_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_light_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_light_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_light_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_cyan",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_cyan",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_cyan",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_cyan",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_purple",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_purple",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_purple",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_purple",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_brown",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_brown",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_brown",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_brown",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_green",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_green",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_green",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_green",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_red",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_red",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_red",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_red",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "south",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_black",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "west",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_black",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "north",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_black",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "east",
+    "part": "2"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_2_black",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_white",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_white",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_white",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_white",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_orange",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_orange",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_orange",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_orange",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_magenta",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_magenta",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_magenta",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_magenta",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_light_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_light_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_light_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_light_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_yellow",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_yellow",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_yellow",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_yellow",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_lime",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_lime",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_lime",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_lime",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_pink",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_pink",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_pink",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_pink",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_light_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_light_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_light_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_light_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_cyan",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_cyan",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_cyan",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_cyan",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_purple",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_purple",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_purple",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_purple",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_brown",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_brown",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_brown",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_brown",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_green",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_green",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_green",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_green",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_red",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_red",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_red",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_red",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_black",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_black",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_black",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_3_black",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_white",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_white",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_white",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_white",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_orange",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_orange",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_orange",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_orange",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_magenta",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_magenta",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_magenta",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_magenta",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_light_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_light_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_light_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_light_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_yellow",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_yellow",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_yellow",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_yellow",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_lime",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_lime",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_lime",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_lime",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_pink",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_pink",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_pink",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_pink",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_light_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_light_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_light_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_light_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_cyan",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_cyan",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_cyan",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_cyan",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_purple",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_purple",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_purple",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_purple",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_brown",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_brown",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_brown",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_brown",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_green",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_green",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_green",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_green",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_red",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_red",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_red",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_red",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "south",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_black",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "west",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_black",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "north",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_black",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "east",
+    "part": "4"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_4_black",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_white",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_white",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_white",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "white",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_white",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_orange",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_orange",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_orange",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "orange",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_orange",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_magenta",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_magenta",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_magenta",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "magenta",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_magenta",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_light_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_light_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_light_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_blue",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_light_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_yellow",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_yellow",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_yellow",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "yellow",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_yellow",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_lime",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_lime",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_lime",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "lime",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_lime",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_pink",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_pink",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_pink",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "pink",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_pink",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "gray",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_light_gray",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_light_gray",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_light_gray",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "light_gray",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_light_gray",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_cyan",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_cyan",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_cyan",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "cyan",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_cyan",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_purple",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_purple",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_purple",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "purple",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_purple",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_blue",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_blue",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_blue",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "blue",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_blue",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_brown",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_brown",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_brown",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "brown",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_brown",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_green",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_green",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_green",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "green",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_green",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_red",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_red",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_red",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "red",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_red",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_black",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_black",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_black",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "color": "black",
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_5_black",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "egg": "1",
+    "facing": "south"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_1",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "egg": "1",
+    "facing": "west"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_1",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "egg": "1",
+    "facing": "north"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_1",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "egg": "1",
+    "facing": "east"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_1",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "egg": "2",
+    "facing": "south"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_2",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "egg": "2",
+    "facing": "west"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "egg": "2",
+    "facing": "north"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "egg": "2",
+    "facing": "east"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "egg": "3",
+    "facing": "south"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_3",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "egg": "3",
+    "facing": "west"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "egg": "3",
+    "facing": "north"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "egg": "3",
+    "facing": "east"
+   },
+   "apply": {
+    "model": "dolluniverse:block/nest_ball_3",
+    "y": 270
+   }
+  }
+ ]
+}

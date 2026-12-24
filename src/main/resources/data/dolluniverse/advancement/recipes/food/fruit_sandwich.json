@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "bread": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:bread"
+          }
+        ]
+      }
+    },
+    "known": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "dolluniverse:fruit_sandwich"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "bread",
+      "known"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "dolluniverse:fruit_sandwich"
+    ]
+  }
+}

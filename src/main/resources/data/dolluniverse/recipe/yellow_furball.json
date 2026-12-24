@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dolluniverse:broken_doll_base"
+    },
+    {
+      "item": "dolluniverse:yellow_fur"
+    }
+  ],
+  "result": {
+    "id": "dolluniverse:yellow_furball",
+    "count": 1
+  }
+}

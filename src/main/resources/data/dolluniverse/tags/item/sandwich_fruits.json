@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "#c:foods/fruit",
+    "#c:foods/berry",
+    {
+      "id": "#c:fruits",
+      "required": false
+    },
+    {
+      "id": "#forge:fruits",
+      "required": false
+    }
+  ]
+}

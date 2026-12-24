@@ -1,0 +1,6 @@
+{
+ "parent": "dolluniverse:block/nest_4",
+ "textures": {
+  "rim": "minecraft:block/green_wool"
+ }
+}

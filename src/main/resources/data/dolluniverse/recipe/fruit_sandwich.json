@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "tag": "dolluniverse:sandwich_fruits"
+    }
+  ],
+  "result": {
+    "id": "dolluniverse:fruit_sandwich",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "W W",
+  "WFW",
+  "PPP"
+ ],
+ "key": {
+  "W": {
+   "tag": "minecraft:wool"
+  },
+  "F": {
+   "item": "minecraft:feather"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "result": {
+  "id": "dolluniverse:cotton_nest",
+  "count": 1
+ }
+}

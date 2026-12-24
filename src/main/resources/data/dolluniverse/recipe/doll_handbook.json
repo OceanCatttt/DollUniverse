@@ -1,0 +1,5 @@
+{
+  "type":"minecraft:crafting_shapeless",
+  "ingredients":[{"item":"minecraft:book"},{"tag":"minecraft:wool"}],
+  "result":{"id":"dolluniverse:doll_handbook"}
+}

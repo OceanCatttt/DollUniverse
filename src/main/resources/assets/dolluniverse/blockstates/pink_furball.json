@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "dolluniverse:block/pink_furball_0"
+    },
+    "stage=1": {
+      "model": "dolluniverse:block/pink_furball_1"
+    },
+    "stage=2": {
+      "model": "dolluniverse:block/pink_furball_2"
+    }
+  }
+}

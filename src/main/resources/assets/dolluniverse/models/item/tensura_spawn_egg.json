@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dolluniverse:item/tensura_spawn_egg"
+  }
+}

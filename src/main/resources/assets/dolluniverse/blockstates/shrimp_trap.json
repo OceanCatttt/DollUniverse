@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "full=false": {
+      "model": "dolluniverse:block/shrimp_trap"
+    },
+    "full=true": {
+      "model": "dolluniverse:block/shrimp_trap_full"
+    }
+  }
+}
